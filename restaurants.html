@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EasyEats Restaurants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span>🛒</span>
+            <h2>EasyEats</h2>
+        </div>
+
+        <p>Take-out made budget-friendly.</p>
+    </nav>
+
+    <section class="restaurants">
+
+        <h1>Restaurants Near You</h1>
+
+        <p>
+            Find affordable food around NJIT!
+        </p>
+
+        <div class="search-box">
+            <h2>Find food near your location</h2>
+
+            
+    <form onsubmit="searchRestaurants(); return false;">
+
+        <input type="text"
+        id="zipcode"
+        placeholder="Enter your ZIP code"
+        required>
+
+        <button type="submit">
+        Search Restaurants
+        </button>
+
+    </form>
+
+
+        </div>
+
+        <h2>Explore Your Favorites</h2>
+
+        <div class="restaurant-row">
+
+            <div class="restaurant-card">
+                <img src="food1.webp">
+                <h2>Burgers</h2>
+                <p>Delicious and affordable meals</p>
+            </div>
+
+            <div class="restaurant-card">
+                <img src="food3.jpg">
+                <h2>Local Restaurants</h2>
+                <p>Explore food near campus</p>
+            </div>
+
+            <div class="restaurant-card">
+                <img src="food5.avif">
+                <h2>Quick Bites</h2>
+                <p>Perfect for busy students</p>
+            </div>
+
+        </div>
+
+        <a href="midterm.html" class="back-button">
+            Back to Home
+        </a>
+
+    </section>
+
+    <section class="add-restaurant">
+
+    <h1>Want to add your restaurant?</h1>
+
+    <div class="restaurant-form">
+
+        <h2>Join our community of vendors!</h2>
+
+        <form>
+
+            <p>What is the name of your business?</p>
+
+            <input type="text" name="Business Name">
+
+            <p>Where is your business located?</p>
+
+            <div class="location-options">
+
+                <label>
+                    <input type="radio" name="Location" value="Newark, NJ">
+                    Newark, NJ
+                </label>
+
+                <label>
+                    <input type="radio" name="Location" value="Harrison, NJ">
+                    Harrison, NJ
+                </label>
+
+                <label>
+                    <input type="radio" name="Location" value="East Orange, NJ">
+                    East Orange, NJ
+                </label>
+
+            </div>
+
+            <p>How can we contact you?</p>
+
+            <input type="text" name="Contact" placeholder="Email or phone number">
+
+            <button type="submit">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script>
+    function searchRestaurants() {
+        var zipcode = document.getElementById("zipcode").value;
+
+        var search = "restaurants near " + zipcode;
+
+        window.open("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(search));
+    }
+</script>
+
+
+</body>
+</html>
+
